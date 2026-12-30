@@ -89,7 +89,9 @@ function renderClock() {
       </div>
       <div class="time">${now.format("h:mm:ss")} <small>${now.format("A")}</small></div>
     </div>
-  `;
+    <a href="/" class="back-link">All Cities</a>
+  `    
+;
 }
 
 // Update the active selection whenever the user picks a different dropdown option
