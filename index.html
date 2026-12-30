@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="src/style.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.10.0/css/flag-icons.min.css" />
+    <script src = "https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.31.0/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.6.6/moment-timezone-with-data-1970-2030.min.js"></script>
     <title>World Clock</title>
   </head>
  <body>
@@ -13,34 +15,34 @@
     <div class="container">
       <select id="city-select" aria-label="Select a city">
         <option value="all">Select a city...</option>
-        <option value="Africa/Addis_Ababa">Ethiopia (Addis Ababa)</option>
-        <option value="Africa/Nairobi">Kenya (Nairobi)</option>
-        <option value="Africa/Asmara">Eritrea (Asmara)</option>
+        <option value="Africa/Addis_Ababa">Ethiopia</option>
+        <option value="Africa/Abuja">Nigeria</option>
+        <option value="Africa/Khartoum">Sudan</option>
       </select>
 
       <div id="city-list">
-        <div class="city" data-tz="Africa/Addis_Ababa">
+        <div class="city" id="ethio">
           <div class="city-left">
             <h2>Addis Ababa <span class="fi fi-et"></span></h2>
                 <div class="date"> <small>saturday</small> </div>
           </div>
-          <div class="time">2:00pm</div>
+          <div class="time">2:00<small>pm</small></div>
         </div>
 
-        <div class="city" data-tz="Africa/Nairobi">
+        <div class="city" id="nigeria">
           <div class="city-left">
-            <h2>Nairobi <span class="fi fi-ke"></span></h2>
+            <h2>Abuja <span class="fi fi-ng"></span></h2>
                 <div class="date"> <small>saturday</small> </div>
           </div>
-          <div class="time">2:00pm</div>
+          <div class="time">2:00<small>pm</small></div>
         </div>
 
-        <div class="city" data-tz="Africa/Asmara">
+        <div class="city" id="sudan">
           <div class="city-left">
-            <h2>Asmara <span class="fi fi-er"></span></h2>
+            <h2>Khartoum <span class="fi fi-sd"></span></h2>
                 <div class="date"> <small>saturday</small> </div>
           </div>
-          <div class="time">2:00pm</div>
+          <div class="time">2:00<small>pm</small></div>
         </div>
       </div>
     </div>
