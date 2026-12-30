@@ -7,31 +7,49 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.10.0/css/flag-icons.min.css" />
     <title>World Clock</title>
   </head>
-  <body>
+ <body>
     <h1>World Clock</h1>
+
     <div class="container">
-      <select name="" id="">
-        <option value="">select a city...</option>
-        <option value="">Ethiopia</option>
-        <option value="">Kenya</option>
-        <option value="">Eritrea</option>
+      <select id="city-select" aria-label="Select a city">
+        <option value="all">Select a city...</option>
+        <option value="Africa/Addis_Ababa">Ethiopia (Addis Ababa)</option>
+        <option value="Africa/Nairobi">Kenya (Nairobi)</option>
+        <option value="Africa/Asmara">Eritrea (Asmara)</option>
       </select>
-      <div class="city">
-        <h2>Addis Ababa <span class="fi fi-et"></span> </h2>
-        <div class="date">saturday</div>
-        <div class="time">2:00pm</div>
-        <h2>Addis Ababa <span class="fi fi-ke"></span> </h2>
-          <div class="date">saturday</div>
-        <div class="time">2:00pm</div>
-        <h2>Addis Ababa <span class="fi fi-er"></span> </h2>
-          <div class="date">saturday</div>
-        <div class="time">2:00pm</div>
+
+      <div id="city-list">
+        <div class="city" data-tz="Africa/Addis_Ababa">
+          <div class="city-left">
+            <h2>Addis Ababa <span class="fi fi-et"></span></h2>
+                <div class="date"> <small>saturday</small> </div>
+          </div>
+          <div class="time">2:00pm</div>
+        </div>
+
+        <div class="city" data-tz="Africa/Nairobi">
+          <div class="city-left">
+            <h2>Nairobi <span class="fi fi-ke"></span></h2>
+                <div class="date"> <small>saturday</small> </div>
+          </div>
+          <div class="time">2:00pm</div>
+        </div>
+
+        <div class="city" data-tz="Africa/Asmara">
+          <div class="city-left">
+            <h2>Asmara <span class="fi fi-er"></span></h2>
+                <div class="date"> <small>saturday</small> </div>
+          </div>
+          <div class="time">2:00pm</div>
+        </div>
       </div>
     </div>
+
     <footer>
-      <small>This project is coded with💖 by Rahel Hailu and
-      <a href="https://github.com/Rahel1219/Time-zones">Open-source on GitHub</a>
-       </small>
+      <small>
+        This project is coded with💖 by <strong>Rahel Hailu</strong> and
+        <a href="https://github.com/Rahel1219/Time-zones">Open-source on GitHub</a>
+      </small>
     </footer>
     <script src="src/index.js"></script>
 
